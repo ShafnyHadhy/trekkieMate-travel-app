@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">TrekkieMate</string>
+    <string name="title_app">TrekkieMate</string>
+    <string name="btn_trending">Trending</string>
+    <string name="btn_nearby">Nearby</string>
+    <string name="btn_top_rated">Top rated</string>
+    <string name="username_thomus">Thomus Muller</string>
+    <string name="username_carlos">Carlos Andrea</string>
+    <string name="caption_post">Chasing peaks, collecting memories,
+        and finding myself along the trail. 🏔️✨ #TrekLife #NatureCalling</string>
+    <string name="tips_title">Pro Tips for Every Trek</string>
+    <string name="tips_pack">Packing Tips</string>
+    <string name="tips_survival">Survival Hacks</string>
+    <string name="tips_gear">Best Gear</string>
+    <string name="tips_safety">Safety Tips</string>
+    <string name="tips_weather">Weather and Climate Tips</string>
+    <string name="tips_navigation">Trail Navigation</string>
+    <string name="tips_food">Food and Hydration</string>
+    <string name="tips_eco">Leave No Trace / Eco Tips</string>
+    <string name="backpack_image">Image of a backpack</string>
+    <string name="hiking_boots_image">Image of hiking boots</string>
+    <string name="first_aid_image">Image of first aid kit</string>
+    <string name="user1_name">Alex Thompson</string>
+    <string name="user2_name">Sarah Lee</string>
+    <string name="user3_name">Michael Kim</string>
+    <string name="user1_last_message">Hey! Are you joining the hike tomorrow?</string>
+    <string name="user2_last_message">Can\'t wait for the weekend trail!</string>
+    <string name="user3_last_message">Sent the photos from yesterday\'s hike!</string>
+    <string name="user1_time">12:45 PM</string>
+    <string name="user2_time">9:30 AM</string>
+    <string name="user3_time">Yesterday</string>
+    <string name="user1_image">Profile picture of Alex Thompson</string>
+    <string name="user2_image">Profile picture of Sarah Lee</string>
+    <string name="user3_image">Profile picture of Michael Kim</string>
+
+</resources>
